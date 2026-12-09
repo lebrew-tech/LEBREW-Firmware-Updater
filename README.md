@@ -16,13 +16,13 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/lebrew-tech/LEBREW-Firmware-Updater/releases/download/v1.2.0/LEBREW-Firmware-Updater.exe?download=1">
+  <a href="https://lebrew-firmware-2026.oss-ap-southeast-1.aliyuncs.com/lebrew/clients/LEBREW-Firmware-Updater-v1.2.3-Windows-r2.exe">
     <img src="docs/assets/download-windows.svg" alt="Download for Windows" width="280">
   </a>
   <a href="https://lebrew-firmware-2026.oss-ap-southeast-1.aliyuncs.com/lebrew/clients/LEBREW-Firmware-Updater-v1.2.0-macos.zip">
     <img src="docs/assets/download-macos.svg" alt="Download for macOS" width="280">
   </a><br>
-  v1.2.0 · Windows 10/11 x64 and macOS (Intel + Apple Silicon).
+  Windows v1.2.3 (Windows 10/11 x64) · macOS v1.2.0 (Intel + Apple Silicon).
 </p>
 
 <p align="center">
@@ -39,7 +39,7 @@
 
 ## ✨ Fresh in v1.2.0
 
-- ⬆️ **The updater can update itself.** Select **Check app updates** in the toolbar. When a newer release is available, the packaged Windows and macOS apps can download, verify and install it. Install v1.2.0 manually once if you are upgrading from an older release.
+- ⬆️ **The updater can update itself.** Select **Check app updates** in the toolbar. When a newer release is available, the packaged Windows and macOS apps can download, verify and install it. If your installed version predates v1.2.0, download the installer above.
 - 🧰 **One button for everyday updates, one toggle for recovery.** **Download & flash** updates the device's main program by default. Enable the small **Full flash** toggle for recovery. It checks the device's flash layout and preserves calibration and settings.
 - 🔄 **Give the device a quick restart.** **Reset device** restarts the device on the selected USB port.
 - 👀 **Two new faces in the product picker.** The picker puts **BrewMaster Linea** (smart coffee scale) first and **AquaDou** (two-in-one coffee analyzer) second. Both are marked **Coming Soon**.
@@ -90,7 +90,7 @@ The interface keeps the important states visible: selected model, firmware versi
 | Windows | Available — packaged desktop application |
 | macOS | Available — universal build for Intel and Apple Silicon |
 
-The latest GitHub Release links to the Windows executable and the macOS download. The macOS build uses an ad-hoc signature and is not notarized. See [Apple’s first-launch instructions](https://support.apple.com/en-us/102445).
+The macOS build uses an ad-hoc signature and is not notarized. See [Apple’s first-launch instructions](https://support.apple.com/en-us/102445).
 
 The current Windows build is unsigned, so Windows SmartScreen may show a warning.
 

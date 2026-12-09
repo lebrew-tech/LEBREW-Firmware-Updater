@@ -16,13 +16,13 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/lebrew-tech/LEBREW-Firmware-Updater/releases/download/v1.2.0/LEBREW-Firmware-Updater.exe?download=1">
+  <a href="https://lebrew-firmware-2026.oss-ap-southeast-1.aliyuncs.com/lebrew/clients/LEBREW-Firmware-Updater-v1.2.3-Windows-r2.exe">
     <img src="docs/assets/download-windows.svg" alt="下载 Windows 版" width="280">
   </a>
   <a href="https://lebrew-firmware-2026.oss-ap-southeast-1.aliyuncs.com/lebrew/clients/LEBREW-Firmware-Updater-v1.2.0-macos.zip">
     <img src="docs/assets/download-macos.svg" alt="下载 macOS 版" width="280">
   </a><br>
-  v1.2.0 · Windows 10/11 x64 与 macOS（Intel + Apple Silicon）。
+  Windows v1.2.3（Windows 10/11 x64）· macOS v1.2.0（Intel + Apple Silicon）。
 </p>
 
 <p align="center">
@@ -39,7 +39,7 @@
 
 ## ✨ v1.2.0 有哪些新鲜事？
 
-- ⬆️ **升级工具也能给自己升级。** 点击顶栏「检查 App 更新」。Windows 和 macOS 发布版检测到新版本后，可在 App 内下载、校验和安装。从旧版升级时，请先手动安装一次 v1.2.0。
+- ⬆️ **升级工具也能给自己升级。** 点击顶栏「检查 App 更新」。Windows 和 macOS 发布版检测到新版本后，可在 App 内下载、校验和安装。如果已安装的版本早于 v1.2.0，请从上方下载安装包。
 - 🧰 **日常升级和售后恢复，各有入口。** 「下载并烧录」默认只更新设备主程序。售后恢复时，可开启右下角的「完整烧录」。工具会核对设备分区布局，保留标定和设备设置。
 - 🔄 **想重启设备，按一下就好。** 「单独复位」会重启当前串口连接的设备。
 - 👀 **产品列表来了两张新面孔。** 产品列表第一是 **BrewMaster Linea** 智能咖啡电子秤，第二是 **AquaDou** 咖啡二合一检测仪，均标注「即将发售」。
@@ -90,7 +90,7 @@
 | Windows | 已提供 — 已打包桌面程序 |
 | macOS | 已提供 — Intel 与 Apple Silicon 通用版 |
 
-最新版 GitHub Release 提供 Windows 安装包和 macOS 下载链接。macOS 通用版采用临时签名，未做 Apple 公证。首次打开可参考 [Apple 的操作说明](https://support.apple.com/en-us/102445)。
+macOS 通用版采用临时签名，未做 Apple 公证。首次打开可参考 [Apple 的操作说明](https://support.apple.com/en-us/102445)。
 
 当前 Windows 版本未做数字签名，Windows SmartScreen 可能显示提示。
 
