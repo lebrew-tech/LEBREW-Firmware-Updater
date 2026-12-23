@@ -16,13 +16,13 @@
 </p>
 
 <p align="center">
-  <a href="https://lebrew-firmware-2026.oss-ap-southeast-1.aliyuncs.com/lebrew/clients/LEBREW-Firmware-Updater-v1.2.4-Windows.exe">
+  <a href="https://lebrew-firmware-2026.oss-ap-southeast-1.aliyuncs.com/lebrew/clients/LEBREW-Firmware-Updater-v1.2.5-Windows.exe">
     <img src="docs/assets/download-windows.svg" alt="下载 Windows 版" width="280">
   </a>
-  <a href="https://lebrew-firmware-2026.oss-ap-southeast-1.aliyuncs.com/lebrew/clients/LEBREW-Firmware-Updater-v1.2.4-macos.zip">
+  <a href="https://lebrew-firmware-2026.oss-ap-southeast-1.aliyuncs.com/lebrew/clients/LEBREW-Firmware-Updater-v1.2.5-macos.zip">
     <img src="docs/assets/download-macos.svg" alt="下载 macOS 版" width="280">
   </a><br>
-  Windows v1.2.4（Windows 10/11 x64）· macOS v1.2.4（Intel + Apple Silicon）。
+  Windows v1.2.5（Windows 10/11 x64）· macOS v1.2.5（Intel + Apple Silicon）。
 </p>
 
 <p align="center">
